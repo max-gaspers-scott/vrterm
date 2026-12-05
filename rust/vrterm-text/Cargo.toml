@@ -1,0 +1,15 @@
+[package]
+name = "vrterm-text"
+version = "0.1.0"
+edition = "2024"
+description = "Font loading, glyph atlas and procedural box/block/braille/powerline glyphs for vrterm"
+license = "MIT OR Apache-2.0"
+publish = false
+# The bundled JetBrains Mono fonts are under the SIL OFL 1.1 (fonts/OFL.txt).
+
+# Standalone for now; will become a member of the rust/ workspace later.
+[dependencies]
+swash = "0.2.10"
+
+[dev-dependencies]
+png = "0.18"

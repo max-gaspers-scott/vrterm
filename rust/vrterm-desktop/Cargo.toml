@@ -1,0 +1,22 @@
+[package]
+name = "vrterm-desktop"
+version = "0.1.0"
+edition = "2024"
+description = "Desktop dev harness for vrterm (winit window, replay/demo, ssh, headless PNG)"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+ash = "0.38"
+ash-window = "0.13"
+raw-window-handle = "0.6"
+winit = { version = "0.30", default-features = false, features = ["rwh_06", "wayland", "wayland-dlopen", "x11"] }
+log = "0.4"
+env_logger = { version = "0.11", default-features = false, features = ["auto-color", "humantime"] }
+png = "0.18"
+tokio = { version = "1", default-features = false, features = ["rt"] }
+vrterm-core = { path = "../vrterm-core" }
+vrterm-text = { path = "../vrterm-text" }
+vrterm-lens = { path = "../vrterm-lens" }
+vrterm-ssh = { path = "../vrterm-ssh" }
+vrterm-render = { path = "../vrterm-render" }

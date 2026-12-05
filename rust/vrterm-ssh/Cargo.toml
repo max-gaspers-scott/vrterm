@@ -1,0 +1,26 @@
+[package]
+name = "vrterm-ssh"
+version = "0.1.0"
+edition = "2024"
+description = "SSH client, key management, known_hosts and reconnect logic for the VR SSH terminal"
+publish = false
+
+# Standalone for now; the integrator can drop this once a root workspace exists.
+[dependencies]
+russh = { version = "0.66.0", default-features = false, features = [
+    "ring",
+    "cipher-aes-ctr",
+    "cipher-aes-gcm",
+    "kex-ecdh",
+    "kex-mlkem",
+    "key-ecdsa",
+    "key-rsa",
+] }
+tokio = { version = "1", features = ["rt-multi-thread", "net", "time", "sync", "macros"] }
+thiserror = "2"
+log = "0.4"
+getrandom = "0.4"
+zeroize = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }

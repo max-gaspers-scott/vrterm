@@ -1,0 +1,21 @@
+# Rust build output
+target/
+target-*/
+**/target/
+
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+*.iml
+.idea/
+
+# Secrets / keys never belong here
+*.pem
+id_*
+!**/src/**/id_*
+*.keystore
+*.jks

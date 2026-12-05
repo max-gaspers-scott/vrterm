@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = ["vrterm-core", "vrterm-text", "vrterm-lens", "vrterm-ssh", "vrterm-render", "vrterm-desktop", "vrterm-android"]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+debug = "line-tables-only"

@@ -1,0 +1,18 @@
+[package]
+name = "vrterm-render"
+version = "0.1.0"
+edition = "2024"
+description = "Vulkan renderer for vrterm: terminal texture layer + composite (flat / UV-map / VR distortion-mesh) pass"
+license = "MIT OR Apache-2.0"
+publish = false
+build = "build.rs"
+
+[dependencies]
+ash = "0.38"
+log = "0.4"
+vrterm-core = { path = "../vrterm-core" }
+vrterm-lens = { path = "../vrterm-lens" }
+vrterm-text = { path = "../vrterm-text" }
+
+[dev-dependencies]
+png = "0.18"
