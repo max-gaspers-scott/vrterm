@@ -109,6 +109,13 @@ clipboard when the switch on the connection screen is on (the default). Inside t
 needs `set -g set-clipboard on` in `~/.tmux.conf`. The default `external` drops OSC 52
 written by programs running in tmux.
 
+### Esc leaves the app / goes to the home screen
+Some cheap Bluetooth keyboards send Android's **Home** key (from a separate
+"Consumer Control" device) instead of Escape while they're in "Android mode".
+Android never delivers Home to apps, so vrterm can't fix this. Switch the
+keyboard to **Windows mode** (often Fn+W); Esc is then a real Escape. Ctrl+[
+also sends Escape. To check what a key sends: `adb shell getevent -l`.
+
 ## Rendering
 
 VR mode draws a precomputed distortion mesh (64×64 cells per eye; every vertex carries the
